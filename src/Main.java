@@ -51,5 +51,6 @@ public class Main {
         timeRab = 640 / kolSotr;
         System.out.println("Если в компании работает "+ kolSotr + " человек, то всего " + timeRab +
                 " часов работы может быть поделено между сотрудниками");
+
         }
     }
